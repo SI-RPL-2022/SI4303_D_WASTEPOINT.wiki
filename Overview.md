@@ -2,6 +2,8 @@
 
 Assalamua'laikum wr. wb.
 
+<img src="https://i.ibb.co/NF29d9c/Logo.png" width=250>
+
 <strong>Waste Point</strong> merupakan aplikasi berbasis web yang diharapkan dapat meningkatkan kontribusi masyarakat dalam pengelolaan dan pemilahan sampah rumah tangga. Aplikasi web ini dapat digunakan oleh berbagai kalangan untuk menyetor sampah sesuai syarat dan ketentuan jenis sampah yang nantinya sampah akan diverifikasi untuk mendapatkan sejumlah poin yang bisa dikonversi menjadi uang elektronik atau ditukar dengan produk spesial Waste Point seperti tempat sampah pemilahan jenis sampah. Berikut merupakan anggota tim kami:
 
 <ul>
