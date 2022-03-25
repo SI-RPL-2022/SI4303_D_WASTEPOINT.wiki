@@ -1,3 +1,4 @@
 ### Berikut merupakan Use Case Diagram aplikasi Waste Point
 
-![Use Case Diagram Waste Point](https://user-images.githubusercontent.com/83332442/159739730-c997b5f0-bd8a-4474-9483-c798914a4945.png)
+![Use Case Diagram](https://user-images.githubusercontent.com/83332442/160056496-aca41cab-4d99-4799-8f43-a4397f395b02.png)
+
