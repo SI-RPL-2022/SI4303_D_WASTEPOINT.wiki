@@ -1,4 +1,4 @@
-# 👋 Welcome to the SI4303_D_WASTEPOINT wiki!
+## 👋 Welcome to the SI4303_D_WASTEPOINT wiki!
 
 <img src="https://i.ibb.co/PDKGpzY/home.png" width=550>
 <br/><br/>
